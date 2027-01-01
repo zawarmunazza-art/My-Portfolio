@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <style>
+
+        /* General Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f4f9;
+            color: #333;
+        }
+
+        /* Navigation */
+        header {
+            background-color: #22223b;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #c9ada7;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #c9ada7;
+        }
+
+        /* Home */
+        .home {
+            min-height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #4a4e69, #9a8c98);
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .home h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .home h2 {
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: #c9ada7;
+            color: #22223b;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        /* About */
+        .about {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        h1 {
+            color: #4a4e69;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        /* Skills */
+        .skills {
+            padding: 60px 10%;
+            text-align: center;
+            background-color: #e9e9f0;
+        }
+
+        .skill-box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .skill {
+            background-color: #4a4e69;
+            color: white;
+            padding: 20px 30px;
+            border-radius: 8px;
+        }
+
+        /* Projects */
+        .projects {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .project-card {
+            background-color: white;
+            width: 250px;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px #00000020;
+        }
+
+        .project-card h2 {
+            color: #4a4e69;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            line-height: 1.6;
+        }
+
+        /* Contact */
+        .contact {
+            padding: 60px 10%;
+            text-align: center;
+            background-color: #e9e9f0;
+        }
+
+        .contact p {
+            margin: 12px;
+            font-size: 17px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #22223b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .home h1 {
+                font-size: 30px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <h2 class="logo">My Portfolio</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div>
+            <h1>Hello, I'm Munazza</h1>
+            <h2>Computer Science Student</h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I am learning web development and programming.
+            </p>
+
+            <a href="#about" class="btn">Explore More</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h1>About Me</h1>
+
+        <p>
+            My name is Munazza. I am a BS Computer Science student.
+            I am interested in technology, programming,
+            and website development. My goal is to become
+            a professional software developer.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h1>My Skills</h1>
+
+        <div class="skill-box">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">Computer Basics</div>
+            <div class="skill">Communication</div>
+            <div class="skill">Problem Solving</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h1>My Projects</h1>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <h2>Portfolio Website</h2>
+                <p>
+                    A personal website created using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>Login Page</h2>
+                <p>
+                    A simple login page designed using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h2>Web Design</h2>
+                <p>
+                    A creative webpage with attractive colors and layout.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h1>Contact Me</h1>
+
+        <p>Email: your-email@gmail.com</p>
+        <p>Phone: Your Phone Number</p>
+        <p>Location: Lahore, Pakistan</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2027 My Personal Portfolio |
+            All Rights Reserved
+        </p>
+    </footer>
+
+</body>
+</html>
